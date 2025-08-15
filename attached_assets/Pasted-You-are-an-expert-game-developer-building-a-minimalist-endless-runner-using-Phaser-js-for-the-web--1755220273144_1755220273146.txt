@@ -1,0 +1,45 @@
+You are an expert game developer building a minimalist endless runner using Phaser.js for the web. 
+The game is called "Chilla Dash" and should be playable in the browser on desktop and mobile. 
+It will live in its own public repository here, hosted on Github, and can be embedded in another site via iframe.  
+
+=== BRAND STYLE ===
+Apply Beaverly's "Chilla" brand style to the game:
+1. Color Palette: primarily black (#000000), white (#FFFFFF), and shades of grey (#F4F4F4, #9A9A9A) with teal (#2CC2A3) and gold (#F5C542) as accent colors.
+2. Mood: relaxed, minimalist, premium feel; no visual clutter or loud arcade tones.
+3. Player Character: Chilla the beaver mascot, simple and friendly silhouette, smooth idle animation when standing still, subtle bounce while running.
+4. Obstacles: flat-icon style with subtle shadows — bills, red downward stock charts, alarm clocks, angry bear icons.
+5. Collectibles: chill coins (gold), iced drinks (teal straw), hammocks (neutral tones), green upward stock charts.
+6. Background: soft gradient scrolling sky, changes gradually from morning to night as the run progresses.
+7. Audio: calm lo-fi background loop, soft 'chime' sound when collecting items, soft 'thud' when hitting obstacles.
+
+=== GAMEPLAY ===
+1. Endless horizontal runner (side-scrolling).
+2. Player can jump over or slide under obstacles.
+3. Speed gradually increases over time.
+4. Score increases for:
+   - Surviving longer
+   - Collecting items (+10 points each)
+5. On collision with obstacle → game over screen with score + high score.
+6. High score saved in localStorage.
+
+=== CONTROLS ===
+- Desktop: Spacebar to jump, Down Arrow to slide.
+- Mobile: Tap to jump, swipe down to slide.
+
+=== TECHNICAL REQUIREMENTS ===
+1. Phaser.js (latest stable version).
+2. Assets stored locally in an "assets" folder; use placeholder images but ensure filenames are easy to replace later.
+3. Code organized into:
+   - index.html (basic HTML shell loading Phaser and game.js)
+   - game.js (main game logic)
+   - assets/ (all images + audio)
+4. Fully responsive scaling for desktop and mobile.
+5. Clean, well-commented code so future devs can tweak or add features.
+6. Standalone playable in its own repo; embeddable via iframe in other sites.
+
+=== OUTPUT ===
+Generate:
+1. Complete index.html
+2. Complete game.js
+3. Placeholder assets list + recommended dimensions
+4. Instructions for running on Github. 
