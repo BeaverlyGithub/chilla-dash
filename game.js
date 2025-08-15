@@ -123,7 +123,7 @@ class ChillaDash extends Phaser.Scene {
         coinGraphics.fillStyle(0xFFD700);
         coinGraphics.fillCircle(20, 20, 12);
         coinGraphics.fillStyle(0xF5C542);
-        coinGraphics.fillText('C', 16, 26, { fontSize: '16px', fontFamily: 'Arial' });
+        coinGraphics.fillCircle(20, 20, 6); // Inner circle instead of text
         coinGraphics.generateTexture('collectible-coin', 40, 40);
         coinGraphics.destroy();
         
@@ -135,7 +135,7 @@ class ChillaDash extends Phaser.Scene {
         drinkGraphics.fillRoundedRect(8, 13, 24, 34, 3);
         drinkGraphics.fillStyle(0x2CC2A3);
         drinkGraphics.fillRect(18, 0, 4, 15); // Straw
-        coinGraphics.generateTexture('collectible-drink', 40, 50);
+        drinkGraphics.generateTexture('collectible-drink', 40, 50);
         drinkGraphics.destroy();
         
         // Hammock
